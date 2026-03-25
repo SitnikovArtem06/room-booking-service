@@ -18,10 +18,10 @@ const (
 func InitDb(ctx context.Context) (*pgxpool.Pool, error) {
 
 	port := envOr("POSTGRES_PORT", "5432")
-	dbName := envOr("POSTGRES_DB", "postgres")
+	dbName := envOr("POSTGRES_DB", "room_booking")
 	dbUser := envOr("POSTGRES_USER", "postgres")
 	dbPassword := envOr("POSTGRES_PASSWORD", "postgres")
-	host := envOr("POSTGRES_HOST", "localhost")
+	host := envOr("POSTGRES_HOST", "db")
 
 	connStr := fmt.Sprintf("postgres://%s:%s@%s:%s/%s", dbUser, dbPassword, host, port, dbName)
 

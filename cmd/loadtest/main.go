@@ -20,9 +20,9 @@ type result struct {
 func main() {
 	var (
 		baseURL     = flag.String("base-url", "http://localhost:8080", "service base URL")
-		roomID      = flag.String("room-id", "22b91e7b-f540-4b22-843f-ed1286a2d53f", "room UUID")
+		roomID      = flag.String("room-id", "5d8a648d-7b3e-4097-aaef-81a37def1de0", "room UUID")
 		date        = flag.String("date", time.Now().UTC().Format("2006-01-02"), "slot date in YYYY-MM-DD")
-		token       = flag.String("token", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAxIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzc0NTI2MjI0LCJpYXQiOjE3NzQ0Mzk4MjR9.kjDjkatLo729k2iYHfiQBH5MH_oxS1fKKZvvcbbE848", "bearer token")
+		token       = flag.String("token", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAxIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzc0NTI5Njg4LCJpYXQiOjE3NzQ0NDMyODh9.HTJ-aEUHCxCGpOJy86-hdmAuh-NSr0SuNe7jM802dGs", "bearer token")
 		requests    = flag.Int("requests", 200, "total request count")
 		concurrency = flag.Int("concurrency", 20, "number of parallel workers")
 		timeout     = flag.Duration("timeout", 3*time.Second, "request timeout")
